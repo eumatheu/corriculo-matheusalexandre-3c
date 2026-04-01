@@ -1,1 +1,1 @@
-# corriculo-matheusalexandre-3c
+# curriculo-matheusalexandre-3c
